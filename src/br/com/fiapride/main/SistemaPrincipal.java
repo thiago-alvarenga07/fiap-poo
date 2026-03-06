@@ -9,21 +9,29 @@ public class SistemaPrincipal {
         // INSTANCIAÇÃO
         // O comando 'new' aloca memória para um novo objeto.
     	//Primeiro ar condicionado
-    	ArCondicionado arcondicionado1 = new ArCondicionado();
-    	arcondicionado1.eficienciaEnergetica = 15.8;
-    	arcondicionado1.capacidadeDeRefrigeracao = 5000;
-    	arcondicionado1.marca = "Midea";
+    	System.out.println("Iniciando sistema SmartWe...\n");
+    	ArCondicionado arCondicionado1 = new ArCondicionado("Midea");
+    	System.out.println("Alterando a potência do ar condicionado 1...");
+    	arCondicionado1.alterarPotRef(50);
+    	arCondicionado1.definirTotal_kWh(18.5);
     	
     	//Segundo ar condicionado
-    	ArCondicionado arcondicionado2 = new ArCondicionado();
-    	arcondicionado2.eficienciaEnergetica = 17.3;
-    	arcondicionado2.capacidadeDeRefrigeracao = 10000;
-    	arcondicionado2.marca = "LG";
+    	ArCondicionado arCondicionado2 = new ArCondicionado("LG");
+    	System.out.println("\nAlterando a potência do ar condicionado 2...");
+    	arCondicionado2.alterarPotRef(70);
+    	arCondicionado2.definirTotal_kWh(15.7);
     	
     	//Exibindo os dados
-    	System.out.println("Sistema SmartWe");
-    	System.out.println("Marca: " + arcondicionado1.marca + " | Capacidade de Refrigeração: " + arcondicionado1.capacidadeDeRefrigeracao + "btu | Eficiência Energética: " + arcondicionado1.eficienciaEnergetica +"kWh");
-    	System.out.println("Marca: " + arcondicionado2.marca + " | Capacidade de Refrigeração: " + arcondicionado2.capacidadeDeRefrigeracao + "btu | Eficiência Energética: " + arcondicionado2.eficienciaEnergetica +"kWh");
+    	System.out.println("\nSistema SmartWe");
+    	System.out.println("Marca: " + arCondicionado1.getMarca() + " | Capacidade de Refrigeração: " + arCondicionado1.getPotRef() + "% | Eficiência Energética: " + arCondicionado1.getTotal_kWh() +"kWh");
+    	System.out.println("Marca: " + arCondicionado2.getMarca() + " | Capacidade de Refrigeração: " + arCondicionado2.getPotRef() + "% | Eficiência Energética: " + arCondicionado2.getTotal_kWh() +"kWh");
+    	
+    	//Teste de encapsulamento
+    	//arCondicionado1.marca = "Penes";
+    	//arCondicionado2.marca = "Penes";
+    	//arCondicionado1.PotRef = 40;
+    	//arCondicionado2.PotRef = 50;
+    	
     	
     	
     }
