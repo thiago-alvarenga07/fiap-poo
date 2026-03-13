@@ -27,8 +27,8 @@ public class SistemaPrincipal {
     	System.out.println("Marca: " + arCondicionado2.getMarca() + " | Capacidade de Refrigeração: " + arCondicionado2.getPotRef() + "% | Eficiência Energética: " + arCondicionado2.getTotal_kWh() +"kWh");
     	
     	//Teste de encapsulamento
-    	//arCondicionado1.marca = "Penes";
-    	//arCondicionado2.marca = "Penes";
+    	//arCondicionado1.marca = "Philco";
+    	//arCondicionado2.marca = "Philips";
     	//arCondicionado1.PotRef = 40;
     	//arCondicionado2.PotRef = 50;
     	
